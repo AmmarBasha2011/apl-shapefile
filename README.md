@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة shapefile للغة APL
 
 ملفات shapefile. كلمات عربية للغة APL تلف حزمة Python الحقيقية `shapefile`.
